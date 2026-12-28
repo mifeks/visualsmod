@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mifeksvisuals",
+  "version": "${version}",
+  "name": "MifeksPRO Visuals",
+  "description": "Клиентское меню визуалов и PvP-функций (правый Shift) для Minecraft 1.21.11.",
+  "authors": ["Mifeks"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["me.mifeks.visuals.VisualsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
